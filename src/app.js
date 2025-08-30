@@ -11,9 +11,9 @@ function accesoUsuario(usuario) {
 }
 
 // Simulando accesos
-accesoUsuario('Carlos');
-accesoUsuario('Ana');
-accesoUsuario('Carlos');
+accesoUsuario('Kevin');
+accesoUsuario('Paulina');
+accesoUsuario('Alexa');
 
 // Advertencia
 console.warn(chalk.redBright('⚠️  Capacidad de usuarios alcanzando el límite'));
@@ -23,8 +23,8 @@ console.error(chalk.red.bold('❌ Error: No se pudo conectar a la base de datos'
 
 // Mostrar usuarios como tabla
 const usuarios = [
-  { nombre: "Carlos", rol: "Admin" },
-  { nombre: "Ana", rol: "User" }
+  { nombre: "Kevin", rol: "Admin" },
+  { nombre: "Paulina", rol: "User" }
 ];
 
 console.log(chalk.cyan('\n📋 Lista de usuarios conectados:'));
